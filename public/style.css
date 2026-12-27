@@ -1,0 +1,21 @@
+:root{color-scheme:dark;--card:#141416;--line:#2a2a2f;--text:#f2f2f3;--muted:#a3a3ab;--beto:#ffb020}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#000;color:var(--text);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:32px 16px}
+#home{min-height:100vh;display:grid;place-content:center;justify-items:center;text-align:center;gap:24px}
+h1{font-size:clamp(2rem,7vw,4rem);line-height:1.1;margin:0}h1 b{color:var(--beto);text-shadow:0 0 32px #ffb02066}
+h2{font-size:1.1rem;margin:0}#server{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;align-items:start}
+section,dialog{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+section{display:grid;gap:12px}label{display:grid;gap:4px;color:var(--muted)}label.check{display:flex;gap:8px}
+input,select,textarea,button{font:inherit;border-radius:8px;border:1px solid var(--line);padding:10px;min-width:0;width:100%;background:#0c0c0e;color:var(--text)}
+input[type=checkbox]{width:auto}textarea{min-height:90px;resize:vertical}
+button{background:var(--beto);color:#000;font-weight:700;cursor:pointer;width:auto;transition:filter .2s,transform .2s}
+button:hover{filter:brightness(1.15)}button:active{transform:scale(.97)}button:disabled{opacity:.5;cursor:wait}
+button.danger{background:#e5484d;color:#fff}button.ghost{background:none;color:var(--text)}
+#start{font-size:1.4rem;padding:14px 64px}:focus-visible{outline:2px solid var(--beto);outline-offset:2px}
+dialog{color:var(--text);width:min(92vw,460px)}dialog[open]{animation:pop .25s}dialog::backdrop{background:#000c}
+#body{margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere;display:grid;gap:8px}#body a{color:var(--beto)}
+menu{display:flex;justify-content:end;gap:8px;padding:0;margin:0}#error{color:#ff8589;margin:8px 0}
+#toast{position:fixed;bottom:16px;left:50%;translate:-50%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;width:max-content;max-width:92vw}#toast:empty{display:none}
+@keyframes pop{from{opacity:0;transform:scale(.95)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

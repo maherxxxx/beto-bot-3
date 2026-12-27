@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beto Bot</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main id="home"><h1>Welcome to <b>Beto</b> Website</h1><button id="start">Start</button></main>
+<main id="dash" hidden><h1>Clean Server</h1><p id="server"></p>
+<div class="grid">
+<section><h2>Channels and categories</h2><label>Channel or category<select id="anyChannel"></select></label><button class="danger" data-op="deleteChannel">Delete</button></section>
+<section><h2>Roles</h2><label>Role<select id="role"></select></label><button class="danger" data-op="deleteRole">Delete role</button></section>
+<section><h2>Delete messages</h2><label>Channel<select class="text" id="purgeChannel"></select></label><label>Number (1–100)<input id="count" type="number" min="1" max="100" value="10"></label>
+<button class="danger" data-op="purge">Delete recent messages</button><label>Or only from a member<input class="search" data-for="purgeMember" placeholder="Search by name"><select id="purgeMember"></select></label><button class="danger" data-op="purgeMember">Delete member’s messages</button></section>
+<section><h2>Send a message</h2><label>Channel<select class="text" id="sendChannel"></select></label><label>Message<textarea id="content" maxlength="1900"></textarea></label>
+<label class="check"><input type="checkbox" id="everyone"> Mention @everyone</label><button data-op="send">Preview and send</button></section>
+<section><h2>Direct message</h2><label>Member<input class="search" data-for="dmMember" placeholder="Search by name"><select id="dmMember"></select></label><label>Message<textarea id="dmContent" maxlength="1900"></textarea></label><button data-op="dm">Preview and send</button></section>
+</div></main>
+<dialog id="modal"><h2 id="title"></h2><div id="body"></div><p id="error" role="alert"></p><menu><button id="cancel" class="ghost">Cancel</button><button id="ok">Done</button></menu></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

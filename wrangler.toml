@@ -1,0 +1,12 @@
+name = "beto-bot"
+compatibility_date = "2026-01-01"
+main = "src/index.js"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[vars]
+DISCORD_CLIENT_ID = "1558114197429026967"
+REPORT_GUILD_ID = "1580960990940368971"
+REPORT_CHANNEL_ID = "1580960991808593972"
